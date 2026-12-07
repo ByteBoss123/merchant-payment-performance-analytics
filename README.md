@@ -8,6 +8,7 @@ guard-railed text-to-SQL assistant with a golden-set evaluation. All inputs are 
 |---|---|---|
 | Olist Brazilian E-Commerce Public Dataset (CC BY-NC-SA 4.0), via GitHub LFS mirror; SHA-256 in `data/raw/SHA256SUMS` | orders, payments, items, sellers, reviews | 99,441 orders, 103,886 payment records, 3,095 sellers (Sep 2016 to Oct 2018, BRL) |
 | Federal Reserve Board, Regulation II *Average Debit Card Interchange Fee by Payment Card Network* (2024) | interchange by network, covered vs exempt | 20 network rows |
+| Federal Reserve Payments Study, *National Payment Volumes, Detailed Data, NPIPS (CY 2015-24)* (Dec 2026), Tables 1, 3, 4, 5, 8 | U.S. general-purpose card and mobile-wallet payments by card type, channel and authentication | 603 cells, 2015-2022 + 2024 |
 | Federal Reserve Board, *2023 Interchange Fee Revenue, Covered Issuer Costs, and ... Fraud Losses* (Dec 2025) | fraud bps and loss shares | published highlights |
 
 **Scope limit (important):** Olist only contains orders that went through checkout; 99.9% have an approval
@@ -21,8 +22,9 @@ python src/build_warehouse.py      # DuckDB star schema + 14 data-quality checks
 python src/analysis.py             # KPIs, approval-delay impact model, late-risk model, promise simulation
 python src/seller_scorecard.py     # merchant scorecard vs category peers + recommendations
 python src/debit_cost_benchmark.py # Fed Reg II routing/cost benchmark (table validated first)
+python src/payments_market_trends.py # U.S. card market trends 2015-2024 (Fed Payments Study, validated first)
 python genai/golden_set.py && python genai/evaluate.py oracle
-python -m pytest -q tests          # 23 tests (19 + 4 security regressions)
+python -m pytest -q tests          # 25 tests
 ```
 `sql/models.sql` (DuckDB, executed) and `sql/snowflake_ddl.sql` (Snowflake port with a read-only role; syntax-parsed, **not executed** against Snowflake).
 
@@ -67,6 +69,27 @@ $0.26/txn vs $0.61 on dual-message ($0.35, 57.4% lower; 0.74 per $100). For cove
 slightly (-$0.02). Adding merchant-borne fraud (2023): dual-message all-in 0.905% of value vs at most 0.607% for
 single-message (upper bound, because the Fed does not publish the merchant share for single-message). Network
 and acquirer fees are excluded.
+
+## U.S. card market trends, 2015-2024 (`src/payments_market_trends.py`)
+This section puts the merchant analysis in the context of the U.S. card market. It uses the Federal Reserve Payments Study tables,
+transcribed into `data/fed/frps_cards_2015_2024.csv`. Before any metric is computed, 362 consistency checks run: every
+parent row must equal the sum of its child rows, credit + debit must equal the general-purpose total, and CAGRs
+recomputed from the levels must be within 0.5 pp of the CAGRs the Fed prints. The study has no 2023 estimate,
+so the latest window is 2021-2024.
+
+| Trend | 2021 | 2024 | What it means for a merchant/acquirer |
+|---|---|---|---|
+| Credit vs non-prepaid debit growth (number, CAGR 2021-24) | | credit +10.4%/yr vs debit +4.2%/yr; credit share 33.1% to 36.7% of payments (51.1% to 56.4% of value) | More volume on credit, which is outside Reg II's debit interchange cap, so acceptance-cost mix shifts upward |
+| Card-not-present share of GP card payments | 36.4% (53.3% of value) | 38.4% (55.9% of value) | Remote now carries most card dollars; CNP fraud controls and authorization performance matter more |
+| Bill pay / recurring / installment (number) | 11.7B | 15.3B (+9.4%/yr, tied with internet) | Recurring billing, retries and credential updates are a growing share of volume |
+| Contactless share of in-person chip payments | 13.2% | 46.6% | Tap is close to half of chip payments; terminal and wallet support are baseline |
+| Mobile-wallet NFC in-person payments | 4.1B | 15.4B (+55.4%/yr) | Wallet tokens are a fast-growing slice of card-present volume |
+| PIN share of in-person non-prepaid debit | 50.4% (2020) | 42.8% | PIN debit typically routes over single-message networks, which the Reg II benchmark above shows as cheaper for exempt-issuer debit; less PIN means fewer transactions on the cheaper rail |
+
+The figures reproduce the Fed's own key findings (remote 38.4% / 55.9%, contactless 46.6%, chip 93.3% vs the Fed's
+93.4%, within rounding). Tableau-ready long table: `results/market_trends_long.csv`. Limits: these are national
+aggregates and do not cover Brazil (the Olist data). The merchant implications are directional reasoning; they are
+not modeled cost estimates.
 
 ## Security scanning
 Bandit, pip-audit (on pinned `requirements.lock`), detect-secrets and CodeQL run in CI, with weekly re-scans and Dependabot.

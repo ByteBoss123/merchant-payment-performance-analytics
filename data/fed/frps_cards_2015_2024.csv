@@ -1,0 +1,604 @@
+segment,fed_table,series,year,number_bn,value_tn_usd
+GP_TOTAL,Table 1. General-Purpose Cards,total,2015,91.9,5.13
+GP_TOTAL,Table 1. General-Purpose Cards,total,2016,99.1,5.46
+GP_TOTAL,Table 1. General-Purpose Cards,total,2017,109.8,5.96
+GP_TOTAL,Table 1. General-Purpose Cards,total,2018,119.6,6.58
+GP_TOTAL,Table 1. General-Purpose Cards,total,2019,127.4,7.00
+GP_TOTAL,Table 1. General-Purpose Cards,total,2020,124.4,7.04
+GP_TOTAL,Table 1. General-Purpose Cards,total,2021,144.6,8.84
+GP_TOTAL,Table 1. General-Purpose Cards,total,2022,153.3,9.76
+GP_TOTAL,Table 1. General-Purpose Cards,total,2024,175.4,10.94
+GP_TOTAL,Table 1. General-Purpose Cards,in_person,2015,72.7,2.93
+GP_TOTAL,Table 1. General-Purpose Cards,in_person,2016,76.7,3.03
+GP_TOTAL,Table 1. General-Purpose Cards,in_person,2017,82.2,3.16
+GP_TOTAL,Table 1. General-Purpose Cards,in_person,2018,86.1,3.30
+GP_TOTAL,Table 1. General-Purpose Cards,in_person,2019,91.1,3.51
+GP_TOTAL,Table 1. General-Purpose Cards,in_person,2020,79.4,3.20
+GP_TOTAL,Table 1. General-Purpose Cards,in_person,2021,91.9,4.13
+GP_TOTAL,Table 1. General-Purpose Cards,in_person,2022,97.8,4.54
+GP_TOTAL,Table 1. General-Purpose Cards,in_person,2024,108.0,4.83
+GP_TOTAL,Table 1. General-Purpose Cards,chip,2015,1.4,0.10
+GP_TOTAL,Table 1. General-Purpose Cards,chip,2016,14.7,0.81
+GP_TOTAL,Table 1. General-Purpose Cards,chip,2017,34.2,1.63
+GP_TOTAL,Table 1. General-Purpose Cards,chip,2018,48.7,2.15
+GP_TOTAL,Table 1. General-Purpose Cards,chip,2019,60.4,2.52
+GP_TOTAL,Table 1. General-Purpose Cards,chip,2020,59.7,2.56
+GP_TOTAL,Table 1. General-Purpose Cards,chip,2021,76.4,3.43
+GP_TOTAL,Table 1. General-Purpose Cards,chip,2022,85.6,3.93
+GP_TOTAL,Table 1. General-Purpose Cards,chip,2024,100.8,4.51
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contact,2015,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contact,2016,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contact,2017,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contact,2018,48.1,2.13
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contact,2019,58.9,2.47
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contact,2020,56.0,2.45
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contact,2021,66.3,3.14
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contact,2022,66.3,3.29
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contact,2024,53.8,2.88
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contactless,2015,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contactless,2016,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contactless,2017,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contactless,2018,0.7,0.02
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contactless,2019,1.6,0.05
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contactless,2020,3.7,0.11
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contactless,2021,10.1,0.29
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contactless,2022,19.3,0.64
+GP_TOTAL,Table 1. General-Purpose Cards,chip_contactless,2024,47.0,1.63
+GP_TOTAL,Table 1. General-Purpose Cards,chip_pin,2015,0.1,<0.01
+GP_TOTAL,Table 1. General-Purpose Cards,chip_pin,2016,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,chip_pin,2017,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,chip_pin,2018,19.2,0.79
+GP_TOTAL,Table 1. General-Purpose Cards,chip_pin,2019,22.6,0.89
+GP_TOTAL,Table 1. General-Purpose Cards,chip_pin,2020,24.1,1.03
+GP_TOTAL,Table 1. General-Purpose Cards,chip_pin,2021,28.1,1.28
+GP_TOTAL,Table 1. General-Purpose Cards,chip_pin,2022,28.4,1.33
+GP_TOTAL,Table 1. General-Purpose Cards,chip_pin,2024,29.8,1.36
+GP_TOTAL,Table 1. General-Purpose Cards,chip_nopin,2015,1.3,0.09
+GP_TOTAL,Table 1. General-Purpose Cards,chip_nopin,2016,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,chip_nopin,2017,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,chip_nopin,2018,29.5,1.36
+GP_TOTAL,Table 1. General-Purpose Cards,chip_nopin,2019,37.8,1.63
+GP_TOTAL,Table 1. General-Purpose Cards,chip_nopin,2020,35.6,1.53
+GP_TOTAL,Table 1. General-Purpose Cards,chip_nopin,2021,48.4,2.14
+GP_TOTAL,Table 1. General-Purpose Cards,chip_nopin,2022,57.2,2.60
+GP_TOTAL,Table 1. General-Purpose Cards,chip_nopin,2024,71.0,3.15
+GP_TOTAL,Table 1. General-Purpose Cards,nochip,2015,71.3,2.84
+GP_TOTAL,Table 1. General-Purpose Cards,nochip,2016,62.0,2.22
+GP_TOTAL,Table 1. General-Purpose Cards,nochip,2017,48.0,1.54
+GP_TOTAL,Table 1. General-Purpose Cards,nochip,2018,37.4,1.15
+GP_TOTAL,Table 1. General-Purpose Cards,nochip,2019,30.7,0.99
+GP_TOTAL,Table 1. General-Purpose Cards,nochip,2020,19.7,0.63
+GP_TOTAL,Table 1. General-Purpose Cards,nochip,2021,15.5,0.70
+GP_TOTAL,Table 1. General-Purpose Cards,nochip,2022,12.2,0.62
+GP_TOTAL,Table 1. General-Purpose Cards,nochip,2024,7.2,0.32
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_pin,2015,16.7,0.64
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_pin,2016,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_pin,2017,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_pin,2018,9.2,0.30
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_pin,2019,7.3,0.23
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_pin,2020,5.4,0.18
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_pin,2021,3.6,0.16
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_pin,2022,2.6,0.11
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_pin,2024,1.8,0.08
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_nopin,2015,54.5,2.19
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_nopin,2016,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_nopin,2017,ND,ND
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_nopin,2018,28.2,0.85
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_nopin,2019,23.4,0.76
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_nopin,2020,14.3,0.45
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_nopin,2021,11.9,0.54
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_nopin,2022,9.6,0.51
+GP_TOTAL,Table 1. General-Purpose Cards,nochip_nopin,2024,5.4,0.24
+GP_TOTAL,Table 1. General-Purpose Cards,remote,2015,19.2,2.19
+GP_TOTAL,Table 1. General-Purpose Cards,remote,2016,22.4,2.43
+GP_TOTAL,Table 1. General-Purpose Cards,remote,2017,27.6,2.79
+GP_TOTAL,Table 1. General-Purpose Cards,remote,2018,33.5,3.29
+GP_TOTAL,Table 1. General-Purpose Cards,remote,2019,36.3,3.49
+GP_TOTAL,Table 1. General-Purpose Cards,remote,2020,45.0,3.85
+GP_TOTAL,Table 1. General-Purpose Cards,remote,2021,52.7,4.71
+GP_TOTAL,Table 1. General-Purpose Cards,remote,2022,55.5,5.22
+GP_TOTAL,Table 1. General-Purpose Cards,remote,2024,67.4,6.11
+GP_TOTAL,Table 1. General-Purpose Cards,remote_moto,2015,2.7,0.60
+GP_TOTAL,Table 1. General-Purpose Cards,remote_moto,2016,2.6,0.56
+GP_TOTAL,Table 1. General-Purpose Cards,remote_moto,2017,2.6,0.58
+GP_TOTAL,Table 1. General-Purpose Cards,remote_moto,2018,2.6,0.63
+GP_TOTAL,Table 1. General-Purpose Cards,remote_moto,2019,2.8,0.66
+GP_TOTAL,Table 1. General-Purpose Cards,remote_moto,2020,2.6,0.63
+GP_TOTAL,Table 1. General-Purpose Cards,remote_moto,2021,2.8,0.75
+GP_TOTAL,Table 1. General-Purpose Cards,remote_moto,2022,3.0,0.87
+GP_TOTAL,Table 1. General-Purpose Cards,remote_moto,2024,2.9,0.93
+GP_TOTAL,Table 1. General-Purpose Cards,remote_internet,2015,11.8,1.20
+GP_TOTAL,Table 1. General-Purpose Cards,remote_internet,2016,13.5,1.27
+GP_TOTAL,Table 1. General-Purpose Cards,remote_internet,2017,17.0,1.44
+GP_TOTAL,Table 1. General-Purpose Cards,remote_internet,2018,21.1,1.75
+GP_TOTAL,Table 1. General-Purpose Cards,remote_internet,2019,23.2,1.91
+GP_TOTAL,Table 1. General-Purpose Cards,remote_internet,2020,30.4,2.28
+GP_TOTAL,Table 1. General-Purpose Cards,remote_internet,2021,35.0,2.87
+GP_TOTAL,Table 1. General-Purpose Cards,remote_internet,2022,37.0,3.14
+GP_TOTAL,Table 1. General-Purpose Cards,remote_internet,2024,45.8,3.73
+GP_TOTAL,Table 1. General-Purpose Cards,remote_billpay_recurring,2015,3.4,0.23
+GP_TOTAL,Table 1. General-Purpose Cards,remote_billpay_recurring,2016,4.0,0.26
+GP_TOTAL,Table 1. General-Purpose Cards,remote_billpay_recurring,2017,4.7,0.29
+GP_TOTAL,Table 1. General-Purpose Cards,remote_billpay_recurring,2018,5.8,0.35
+GP_TOTAL,Table 1. General-Purpose Cards,remote_billpay_recurring,2019,7.4,0.41
+GP_TOTAL,Table 1. General-Purpose Cards,remote_billpay_recurring,2020,9.2,0.48
+GP_TOTAL,Table 1. General-Purpose Cards,remote_billpay_recurring,2021,11.7,0.60
+GP_TOTAL,Table 1. General-Purpose Cards,remote_billpay_recurring,2022,12.5,0.69
+GP_TOTAL,Table 1. General-Purpose Cards,remote_billpay_recurring,2024,15.3,0.87
+GP_TOTAL,Table 1. General-Purpose Cards,remote_other,2015,1.3,0.17
+GP_TOTAL,Table 1. General-Purpose Cards,remote_other,2016,2.3,0.34
+GP_TOTAL,Table 1. General-Purpose Cards,remote_other,2017,3.3,0.49
+GP_TOTAL,Table 1. General-Purpose Cards,remote_other,2018,4.0,0.56
+GP_TOTAL,Table 1. General-Purpose Cards,remote_other,2019,2.9,0.51
+GP_TOTAL,Table 1. General-Purpose Cards,remote_other,2020,2.8,0.46
+GP_TOTAL,Table 1. General-Purpose Cards,remote_other,2021,3.1,0.49
+GP_TOTAL,Table 1. General-Purpose Cards,remote_other,2022,2.9,0.52
+GP_TOTAL,Table 1. General-Purpose Cards,remote_other,2024,3.4,0.58
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,total,2015,56.6,2.18
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,total,2016,60.4,2.31
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,total,2017,66.8,2.47
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,total,2018,72.7,2.75
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,total,2019,76.8,2.88
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,total,2020,76.2,3.14
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,total,2021,87.8,3.94
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,total,2022,89.1,3.99
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,total,2024,99.3,4.34
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,in_person,2015,47.5,1.53
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,in_person,2016,49.7,1.57
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,in_person,2017,53.3,1.63
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,in_person,2018,56.0,1.73
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,in_person,2019,58.3,1.78
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,in_person,2020,52.4,1.76
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,in_person,2021,59.0,2.16
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,in_person,2022,60.2,2.25
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,in_person,2024,64.5,2.32
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip,2015,0.4,0.02
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip,2016,8.0,0.34
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip,2017,21.7,0.82
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip,2018,32.5,1.15
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip,2019,40.3,1.34
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip,2020,41.2,1.48
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip,2021,50.8,1.92
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip,2022,54.0,2.06
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip,2024,61.0,2.21
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contact,2015,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contact,2016,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contact,2017,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contact,2018,32.1,1.15
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contact,2019,39.5,1.33
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contact,2020,38.9,1.43
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contact,2021,44.6,1.79
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contact,2022,42.7,1.77
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contact,2024,33.6,1.46
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contactless,2015,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contactless,2016,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contactless,2017,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contactless,2018,0.4,<0.01
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contactless,2019,0.8,0.01
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contactless,2020,2.4,0.05
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contactless,2021,6.2,0.12
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contactless,2022,11.2,0.29
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_contactless,2024,27.4,0.74
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_pin,2015,0.1,<0.01
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_pin,2016,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_pin,2017,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_pin,2018,18.4,0.76
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_pin,2019,21.7,0.86
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_pin,2020,22.7,0.98
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_pin,2021,26.4,1.20
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_pin,2022,26.3,1.24
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_pin,2024,26.6,1.23
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_nopin,2015,0.3,0.01
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_nopin,2016,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_nopin,2017,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_nopin,2018,14.0,0.39
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_nopin,2019,18.7,0.48
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_nopin,2020,18.5,0.50
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_nopin,2021,24.4,0.72
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_nopin,2022,27.6,0.82
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,chip_nopin,2024,34.4,0.98
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip,2015,47.1,1.51
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip,2016,41.7,1.23
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip,2017,31.6,0.80
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip,2018,23.5,0.58
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip,2019,18.0,0.44
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip,2020,11.1,0.28
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip,2021,8.2,0.25
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip,2022,6.2,0.20
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip,2024,3.5,0.12
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_pin,2015,15.4,0.60
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_pin,2016,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_pin,2017,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_pin,2018,7.7,0.25
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_pin,2019,5.9,0.18
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_pin,2020,3.7,0.11
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_pin,2021,2.3,0.08
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_pin,2022,1.7,0.07
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_pin,2024,1.0,0.04
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_nopin,2015,31.8,0.91
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_nopin,2016,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_nopin,2017,ND,ND
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_nopin,2018,15.8,0.33
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_nopin,2019,12.1,0.26
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_nopin,2020,7.4,0.17
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_nopin,2021,5.9,0.16
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_nopin,2022,4.5,0.13
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,nochip_nopin,2024,2.5,0.07
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote,2015,9.1,0.65
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote,2016,10.7,0.74
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote,2017,13.5,0.85
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote,2018,16.7,1.02
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote,2019,18.5,1.09
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote,2020,23.8,1.38
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote,2021,28.8,1.77
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote,2022,28.9,1.74
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote,2024,34.8,2.02
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_moto,2015,1.4,0.16
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_moto,2016,1.3,0.15
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_moto,2017,1.3,0.15
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_moto,2018,1.3,0.16
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_moto,2019,1.6,0.16
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_moto,2020,1.3,0.18
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_moto,2021,1.4,0.20
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_moto,2022,1.4,0.21
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_moto,2024,1.3,0.20
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_internet,2015,5.5,0.37
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_internet,2016,6.3,0.40
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_internet,2017,8.4,0.47
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_internet,2018,10.9,0.61
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_internet,2019,11.8,0.65
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_internet,2020,16.0,0.87
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_internet,2021,19.0,1.14
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_internet,2022,19.1,1.10
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_internet,2024,23.6,1.31
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_billpay_recurring,2015,1.5,0.08
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_billpay_recurring,2016,1.9,0.10
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_billpay_recurring,2017,2.2,0.11
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_billpay_recurring,2018,2.8,0.13
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_billpay_recurring,2019,3.9,0.17
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_billpay_recurring,2020,5.1,0.21
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_billpay_recurring,2021,6.6,0.27
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_billpay_recurring,2022,6.9,0.29
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_billpay_recurring,2024,8.5,0.37
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_other,2015,0.8,0.05
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_other,2016,1.2,0.09
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_other,2017,1.5,0.11
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_other,2018,1.7,0.12
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_other,2019,1.3,0.11
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_other,2020,1.4,0.12
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_other,2021,1.8,0.17
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_other,2022,1.4,0.13
+DEBIT_NONPREPAID,Table 3. General-Purpose Non-Prepaid Debit Cards,remote_other,2024,1.4,0.13
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,total,2015,4.3,0.15
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,total,2016,4.4,0.15
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,total,2017,5.3,0.16
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,total,2018,6.0,0.19
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,total,2019,6.5,0.21
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,total,2020,8.5,0.31
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,total,2021,9.0,0.38
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,total,2022,9.0,0.35
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,total,2024,11.8,0.43
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,in_person,2015,3.5,0.10
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,in_person,2016,3.6,0.10
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,in_person,2017,4.1,0.10
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,in_person,2018,4.5,0.12
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,in_person,2019,4.9,0.13
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,in_person,2020,5.8,0.19
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,in_person,2021,5.9,0.23
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,in_person,2022,6.2,0.21
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,in_person,2024,7.9,0.24
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip,2015,<0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip,2016,0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip,2017,0.5,0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip,2018,0.9,0.03
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip,2019,1.2,0.03
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip,2020,2.0,0.06
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip,2021,2.7,0.10
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip,2022,3.7,0.11
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip,2024,5.8,0.16
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contact,2015,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contact,2016,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contact,2017,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contact,2018,0.9,0.03
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contact,2019,1.2,0.03
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contact,2020,1.9,0.06
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contact,2021,2.3,0.09
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contact,2022,2.7,0.09
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contact,2024,3.1,0.12
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contactless,2015,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contactless,2016,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contactless,2017,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contactless,2018,<0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contactless,2019,<0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contactless,2020,0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contactless,2021,0.5,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contactless,2022,1.0,0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_contactless,2024,2.7,0.04
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_pin,2015,<0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_pin,2016,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_pin,2017,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_pin,2018,0.7,0.02
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_pin,2019,0.8,0.02
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_pin,2020,1.2,0.05
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_pin,2021,1.5,0.08
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_pin,2022,1.9,0.08
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_pin,2024,2.8,0.10
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_nopin,2015,<0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_nopin,2016,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_nopin,2017,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_nopin,2018,0.2,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_nopin,2019,0.4,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_nopin,2020,0.8,0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_nopin,2021,1.2,0.02
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_nopin,2022,1.7,0.03
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,chip_nopin,2024,3.0,0.07
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip,2015,3.5,0.10
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip,2016,3.5,0.10
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip,2017,3.6,0.09
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip,2018,3.6,0.09
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip,2019,3.6,0.10
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip,2020,3.8,0.13
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip,2021,3.2,0.13
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip,2022,2.5,0.10
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip,2024,2.0,0.08
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_pin,2015,1.4,0.04
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_pin,2016,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_pin,2017,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_pin,2018,1.5,0.05
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_pin,2019,1.4,0.05
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_pin,2020,1.7,0.07
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_pin,2021,1.2,0.07
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_pin,2022,0.9,0.04
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_pin,2024,0.7,0.03
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_nopin,2015,2.1,0.06
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_nopin,2016,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_nopin,2017,ND,ND
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_nopin,2018,2.1,0.05
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_nopin,2019,2.2,0.05
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_nopin,2020,2.2,0.06
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_nopin,2021,1.9,0.06
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_nopin,2022,1.6,0.05
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,nochip_nopin,2024,1.3,0.05
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote,2015,0.8,0.05
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote,2016,0.8,0.05
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote,2017,1.2,0.06
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote,2018,1.5,0.07
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote,2019,1.7,0.08
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote,2020,2.7,0.12
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote,2021,3.0,0.15
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote,2022,2.8,0.15
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote,2024,4.0,0.18
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_moto,2015,0.1,0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_moto,2016,0.1,0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_moto,2017,0.1,0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_moto,2018,0.2,0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_moto,2019,0.1,0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_moto,2020,0.2,0.02
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_moto,2021,0.2,0.02
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_moto,2022,0.2,0.02
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_moto,2024,0.2,0.02
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_internet,2015,0.5,0.03
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_internet,2016,0.6,0.03
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_internet,2017,0.8,0.03
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_internet,2018,1.0,0.04
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_internet,2019,1.2,0.05
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_internet,2020,1.9,0.08
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_internet,2021,2.2,0.10
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_internet,2022,2.1,0.10
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_internet,2024,3.1,0.13
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_billpay_recurring,2015,<0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_billpay_recurring,2016,<0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_billpay_recurring,2017,<0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_billpay_recurring,2018,0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_billpay_recurring,2019,0.2,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_billpay_recurring,2020,0.3,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_billpay_recurring,2021,0.4,0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_billpay_recurring,2022,0.3,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_billpay_recurring,2024,0.4,0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_other,2015,<0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_other,2016,<0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_other,2017,0.1,<0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_other,2018,0.2,0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_other,2019,0.2,0.01
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_other,2020,0.2,0.02
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_other,2021,0.2,0.02
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_other,2022,0.2,0.02
+DEBIT_PREPAID,Table 4. General-Purpose Prepaid Debit Cards,remote_other,2024,0.3,0.02
+CREDIT,Table 5. General-Purpose Credit Cards,total,2015,31.0,2.80
+CREDIT,Table 5. General-Purpose Credit Cards,total,2016,34.3,3.00
+CREDIT,Table 5. General-Purpose Credit Cards,total,2017,37.7,3.32
+CREDIT,Table 5. General-Purpose Credit Cards,total,2018,40.9,3.64
+CREDIT,Table 5. General-Purpose Credit Cards,total,2019,44.0,3.91
+CREDIT,Table 5. General-Purpose Credit Cards,total,2020,39.7,3.59
+CREDIT,Table 5. General-Purpose Credit Cards,total,2021,47.8,4.52
+CREDIT,Table 5. General-Purpose Credit Cards,total,2022,55.3,5.42
+CREDIT,Table 5. General-Purpose Credit Cards,total,2024,64.3,6.17
+CREDIT,Table 5. General-Purpose Credit Cards,in_person,2015,21.7,1.30
+CREDIT,Table 5. General-Purpose Credit Cards,in_person,2016,23.4,1.36
+CREDIT,Table 5. General-Purpose Credit Cards,in_person,2017,24.8,1.43
+CREDIT,Table 5. General-Purpose Credit Cards,in_person,2018,25.6,1.45
+CREDIT,Table 5. General-Purpose Credit Cards,in_person,2019,28.0,1.60
+CREDIT,Table 5. General-Purpose Credit Cards,in_person,2020,21.2,1.25
+CREDIT,Table 5. General-Purpose Credit Cards,in_person,2021,26.9,1.73
+CREDIT,Table 5. General-Purpose Credit Cards,in_person,2022,31.5,2.09
+CREDIT,Table 5. General-Purpose Credit Cards,in_person,2024,35.6,2.26
+CREDIT,Table 5. General-Purpose Credit Cards,chip,2015,1.0,0.08
+CREDIT,Table 5. General-Purpose Credit Cards,chip,2016,6.6,0.47
+CREDIT,Table 5. General-Purpose Credit Cards,chip,2017,12.1,0.79
+CREDIT,Table 5. General-Purpose Credit Cards,chip,2018,15.4,0.97
+CREDIT,Table 5. General-Purpose Credit Cards,chip,2019,18.8,1.15
+CREDIT,Table 5. General-Purpose Credit Cards,chip,2020,16.5,1.02
+CREDIT,Table 5. General-Purpose Credit Cards,chip,2021,22.9,1.41
+CREDIT,Table 5. General-Purpose Credit Cards,chip,2022,28.0,1.76
+CREDIT,Table 5. General-Purpose Credit Cards,chip,2024,34.0,2.14
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contact,2015,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contact,2016,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contact,2017,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contact,2018,15.1,0.96
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contact,2019,18.1,1.11
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contact,2020,15.3,0.96
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contact,2021,19.5,1.25
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contact,2022,20.9,1.42
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contact,2024,17.1,1.30
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contactless,2015,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contactless,2016,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contactless,2017,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contactless,2018,0.3,0.01
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contactless,2019,0.7,0.04
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contactless,2020,1.2,0.06
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contactless,2021,3.4,0.16
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contactless,2022,7.0,0.34
+CREDIT,Table 5. General-Purpose Credit Cards,chip_contactless,2024,16.9,0.84
+CREDIT,Table 5. General-Purpose Credit Cards,chip_pin,2015,<0.1,<0.01
+CREDIT,Table 5. General-Purpose Credit Cards,chip_pin,2016,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,chip_pin,2017,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,chip_pin,2018,0.1,<0.01
+CREDIT,Table 5. General-Purpose Credit Cards,chip_pin,2019,0.1,<0.01
+CREDIT,Table 5. General-Purpose Credit Cards,chip_pin,2020,0.1,<0.01
+CREDIT,Table 5. General-Purpose Credit Cards,chip_pin,2021,0.2,<0.01
+CREDIT,Table 5. General-Purpose Credit Cards,chip_pin,2022,0.2,0.01
+CREDIT,Table 5. General-Purpose Credit Cards,chip_pin,2024,0.3,0.03
+CREDIT,Table 5. General-Purpose Credit Cards,chip_nopin,2015,1.0,0.08
+CREDIT,Table 5. General-Purpose Credit Cards,chip_nopin,2016,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,chip_nopin,2017,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,chip_nopin,2018,15.2,0.97
+CREDIT,Table 5. General-Purpose Credit Cards,chip_nopin,2019,18.7,1.14
+CREDIT,Table 5. General-Purpose Credit Cards,chip_nopin,2020,16.4,1.01
+CREDIT,Table 5. General-Purpose Credit Cards,chip_nopin,2021,22.8,1.40
+CREDIT,Table 5. General-Purpose Credit Cards,chip_nopin,2022,27.8,1.75
+CREDIT,Table 5. General-Purpose Credit Cards,chip_nopin,2024,33.6,2.11
+CREDIT,Table 5. General-Purpose Credit Cards,nochip,2015,20.7,1.22
+CREDIT,Table 5. General-Purpose Credit Cards,nochip,2016,16.8,0.89
+CREDIT,Table 5. General-Purpose Credit Cards,nochip,2017,12.8,0.64
+CREDIT,Table 5. General-Purpose Credit Cards,nochip,2018,10.3,0.47
+CREDIT,Table 5. General-Purpose Credit Cards,nochip,2019,9.1,0.45
+CREDIT,Table 5. General-Purpose Credit Cards,nochip,2020,4.8,0.23
+CREDIT,Table 5. General-Purpose Credit Cards,nochip,2021,4.0,0.32
+CREDIT,Table 5. General-Purpose Credit Cards,nochip,2022,3.5,0.32
+CREDIT,Table 5. General-Purpose Credit Cards,nochip,2024,1.6,0.12
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_pin,2015,<0.1,<0.01
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_pin,2016,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_pin,2017,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_pin,2018,<0.1,<0.01
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_pin,2019,<0.1,<0.01
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_pin,2020,<0.1,<0.01
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_pin,2021,<0.1,<0.01
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_pin,2022,<0.1,<0.01
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_pin,2024,<0.1,<0.01
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_nopin,2015,20.6,1.22
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_nopin,2016,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_nopin,2017,ND,ND
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_nopin,2018,10.3,0.47
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_nopin,2019,9.1,0.45
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_nopin,2020,4.8,0.23
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_nopin,2021,4.0,0.32
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_nopin,2022,3.5,0.32
+CREDIT,Table 5. General-Purpose Credit Cards,nochip_nopin,2024,1.6,0.12
+CREDIT,Table 5. General-Purpose Credit Cards,remote,2015,9.3,1.50
+CREDIT,Table 5. General-Purpose Credit Cards,remote,2016,10.9,1.64
+CREDIT,Table 5. General-Purpose Credit Cards,remote,2017,12.9,1.89
+CREDIT,Table 5. General-Purpose Credit Cards,remote,2018,15.3,2.20
+CREDIT,Table 5. General-Purpose Credit Cards,remote,2019,16.0,2.31
+CREDIT,Table 5. General-Purpose Credit Cards,remote,2020,18.5,2.35
+CREDIT,Table 5. General-Purpose Credit Cards,remote,2021,20.9,2.79
+CREDIT,Table 5. General-Purpose Credit Cards,remote,2022,23.8,3.34
+CREDIT,Table 5. General-Purpose Credit Cards,remote,2024,28.7,3.91
+CREDIT,Table 5. General-Purpose Credit Cards,remote_moto,2015,1.2,0.43
+CREDIT,Table 5. General-Purpose Credit Cards,remote_moto,2016,1.2,0.41
+CREDIT,Table 5. General-Purpose Credit Cards,remote_moto,2017,1.1,0.41
+CREDIT,Table 5. General-Purpose Credit Cards,remote_moto,2018,1.1,0.46
+CREDIT,Table 5. General-Purpose Credit Cards,remote_moto,2019,1.1,0.48
+CREDIT,Table 5. General-Purpose Credit Cards,remote_moto,2020,1.1,0.44
+CREDIT,Table 5. General-Purpose Credit Cards,remote_moto,2021,1.3,0.53
+CREDIT,Table 5. General-Purpose Credit Cards,remote_moto,2022,1.4,0.64
+CREDIT,Table 5. General-Purpose Credit Cards,remote_moto,2024,1.5,0.70
+CREDIT,Table 5. General-Purpose Credit Cards,remote_internet,2015,5.8,0.81
+CREDIT,Table 5. General-Purpose Credit Cards,remote_internet,2016,6.6,0.84
+CREDIT,Table 5. General-Purpose Credit Cards,remote_internet,2017,7.7,0.94
+CREDIT,Table 5. General-Purpose Credit Cards,remote_internet,2018,9.2,1.10
+CREDIT,Table 5. General-Purpose Credit Cards,remote_internet,2019,10.2,1.21
+CREDIT,Table 5. General-Purpose Credit Cards,remote_internet,2020,12.5,1.33
+CREDIT,Table 5. General-Purpose Credit Cards,remote_internet,2021,13.8,1.63
+CREDIT,Table 5. General-Purpose Credit Cards,remote_internet,2022,15.8,1.94
+CREDIT,Table 5. General-Purpose Credit Cards,remote_internet,2024,19.2,2.30
+CREDIT,Table 5. General-Purpose Credit Cards,remote_billpay_recurring,2015,1.9,0.15
+CREDIT,Table 5. General-Purpose Credit Cards,remote_billpay_recurring,2016,2.0,0.16
+CREDIT,Table 5. General-Purpose Credit Cards,remote_billpay_recurring,2017,2.4,0.17
+CREDIT,Table 5. General-Purpose Credit Cards,remote_billpay_recurring,2018,2.9,0.21
+CREDIT,Table 5. General-Purpose Credit Cards,remote_billpay_recurring,2019,3.3,0.23
+CREDIT,Table 5. General-Purpose Credit Cards,remote_billpay_recurring,2020,3.8,0.26
+CREDIT,Table 5. General-Purpose Credit Cards,remote_billpay_recurring,2021,4.7,0.33
+CREDIT,Table 5. General-Purpose Credit Cards,remote_billpay_recurring,2022,5.3,0.39
+CREDIT,Table 5. General-Purpose Credit Cards,remote_billpay_recurring,2024,6.3,0.48
+CREDIT,Table 5. General-Purpose Credit Cards,remote_other,2015,0.5,0.11
+CREDIT,Table 5. General-Purpose Credit Cards,remote_other,2016,1.1,0.24
+CREDIT,Table 5. General-Purpose Credit Cards,remote_other,2017,1.6,0.37
+CREDIT,Table 5. General-Purpose Credit Cards,remote_other,2018,2.1,0.43
+CREDIT,Table 5. General-Purpose Credit Cards,remote_other,2019,1.4,0.39
+CREDIT,Table 5. General-Purpose Credit Cards,remote_other,2020,1.2,0.32
+CREDIT,Table 5. General-Purpose Credit Cards,remote_other,2021,1.1,0.31
+CREDIT,Table 5. General-Purpose Credit Cards,remote_other,2022,1.3,0.37
+CREDIT,Table 5. General-Purpose Credit Cards,remote_other,2024,1.7,0.42
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,total,2015,1.3,0.05
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,total,2016,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,total,2017,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,total,2018,2.9,0.11
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,total,2019,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,total,2020,6.9,0.28
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,total,2021,9.7,0.39
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,total,2022,14.9,0.55
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,total,2024,27.2,0.95
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase,2015,1.3,0.05
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase,2016,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase,2017,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase,2018,2.8,0.09
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase,2019,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase,2020,6.6,0.23
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase,2021,9.1,0.32
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase,2022,14.2,0.47
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase,2024,26.0,0.83
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person,2015,0.6,0.02
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person,2016,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person,2017,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person,2018,1.3,0.03
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person,2019,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person,2020,2.9,0.07
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person,2021,4.7,0.11
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person,2022,8.0,0.20
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person,2024,16.4,0.39
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_nfc,2015,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_nfc,2016,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_nfc,2017,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_nfc,2018,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_nfc,2019,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_nfc,2020,2.1,0.05
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_nfc,2021,4.1,0.09
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_nfc,2022,7.1,0.16
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_nfc,2024,15.4,0.34
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_qr,2015,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_qr,2016,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_qr,2017,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_qr,2018,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_qr,2019,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_qr,2020,0.8,0.02
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_qr,2021,0.6,0.03
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_qr,2022,0.9,0.04
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_in_person_qr,2024,1.0,0.05
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_remote,2015,0.6,0.03
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_remote,2016,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_remote,2017,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_remote,2018,1.4,0.07
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_remote,2019,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_remote,2020,3.7,0.16
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_remote,2021,4.4,0.20
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_remote,2022,6.3,0.27
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,purchase_remote,2024,9.6,0.44
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,p2p,2015,<0.1,<0.01
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,p2p,2016,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,p2p,2017,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,p2p,2018,0.2,0.02
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,p2p,2019,ND,ND
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,p2p,2020,0.4,0.05
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,p2p,2021,0.5,0.07
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,p2p,2022,0.7,0.08
+MOBILE_WALLET,Table 8. Alternative Payment Methods & Systems: Mobile Wallet Processors,p2p,2024,1.2,0.12

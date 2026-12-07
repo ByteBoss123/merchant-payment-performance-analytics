@@ -1,1 +1,2 @@
 source: https://www.federalreserve.gov/paymentsystems/regii-average-interchange-fee.htm (2024 table, retrieved 2026-11-19 via HTML; direct CSV download not reachable from build environment)
+frps_cards_2015_2024.csv: https://www.federalreserve.gov/paymentsystems/frps_cy2015_24_detailed_NPIPS_tables.htm (Tables 1, 3, 4, 5 and the Mobile Wallet Processors block of Table 8; read from the HTML tables in a browser on 2026-12-07; 'ND' = no data, '<0.1' = below display threshold, kept as printed)

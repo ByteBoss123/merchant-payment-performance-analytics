@@ -1,0 +1,141 @@
+{
+  "source": "Federal Reserve Payments Study, NPIPS detailed data CY2015-24 (Tables 1, 3, 4, 5, 8)",
+  "validation": {
+    "checks": 362,
+    "failures": [],
+    "pass": true,
+    "max_cagr_gap_pp": 0.5
+  },
+  "card_mix": {
+    "CREDIT": {
+      "cagr_2018_21_number": 5.3,
+      "cagr_2021_24_number": 10.4,
+      "cagr_2021_24_value": 10.9,
+      "avg_ticket_2021_usd": 94.56,
+      "avg_ticket_2024_usd": 95.96
+    },
+    "DEBIT_NONPREPAID": {
+      "cagr_2018_21_number": 6.5,
+      "cagr_2021_24_number": 4.2,
+      "cagr_2021_24_value": 3.3,
+      "avg_ticket_2021_usd": 44.87,
+      "avg_ticket_2024_usd": 43.71
+    },
+    "DEBIT_PREPAID": {
+      "cagr_2018_21_number": 14.5,
+      "cagr_2021_24_number": 9.4,
+      "cagr_2021_24_value": 4.2,
+      "avg_ticket_2021_usd": 42.22,
+      "avg_ticket_2024_usd": 36.44
+    }
+  },
+  "credit_share_of_gp": {
+    "2015": {
+      "number_pct": 33.7,
+      "value_pct": 54.6
+    },
+    "2018": {
+      "number_pct": 34.2,
+      "value_pct": 55.3
+    },
+    "2021": {
+      "number_pct": 33.1,
+      "value_pct": 51.1
+    },
+    "2024": {
+      "number_pct": 36.7,
+      "value_pct": 56.4
+    }
+  },
+  "remote_share_of_gp": {
+    "2015": {
+      "number_pct": 20.9,
+      "value_pct": 42.7
+    },
+    "2018": {
+      "number_pct": 28.0,
+      "value_pct": 50.0
+    },
+    "2021": {
+      "number_pct": 36.4,
+      "value_pct": 53.3
+    },
+    "2022": {
+      "number_pct": 36.2,
+      "value_pct": 53.5
+    },
+    "2024": {
+      "number_pct": 38.4,
+      "value_pct": 55.9
+    }
+  },
+  "remote_subchannel_cagr_2021_24_number": {
+    "remote_internet": 9.4,
+    "remote_billpay_recurring": 9.4,
+    "remote_moto": 1.2,
+    "remote_other": 3.1
+  },
+  "in_person_vs_remote_cagr_2021_24_number": {
+    "in_person": 5.5,
+    "remote": 8.5
+  },
+  "covid_2019_20_change_pct_number": {
+    "in_person": -12.8,
+    "remote": 24.0
+  },
+  "in_person_chip_share_pct": {
+    "2018": 56.6,
+    "2021": 83.1,
+    "2022": 87.5,
+    "2024": 93.3
+  },
+  "contactless_share_of_chip_pct": {
+    "GP_TOTAL": {
+      "2018": 1.4,
+      "2021": 13.2,
+      "2022": 22.5,
+      "2024": 46.6
+    },
+    "CREDIT": {
+      "2018": 1.9,
+      "2021": 14.8,
+      "2022": 25.0,
+      "2024": 49.7
+    },
+    "DEBIT_NONPREPAID": {
+      "2018": 1.2,
+      "2021": 12.2,
+      "2022": 20.7,
+      "2024": 44.9
+    },
+    "DEBIT_PREPAID": {
+      "2018": null,
+      "2021": 18.5,
+      "2022": 27.0,
+      "2024": 46.6
+    }
+  },
+  "nonprepaid_debit_in_person_pin_share_pct": {
+    "2018": 46.6,
+    "2020": 50.4,
+    "2022": 46.5,
+    "2024": 42.8
+  },
+  "gp_chip_pin_share_of_chip_pct": {
+    "2018": 39.4,
+    "2020": 40.4,
+    "2022": 33.2,
+    "2024": 29.6
+  },
+  "mobile_wallet": {
+    "in_person_nfc_bn": {
+      "2020": 2.1,
+      "2021": 4.1,
+      "2022": 7.1,
+      "2024": 15.4
+    },
+    "in_person_nfc_cagr_2021_24": 55.4,
+    "in_person_wallet_vs_gp_in_person_pct_2024": 15.2,
+    "note": "wallet payments mostly ride on GP cards, so this is an overlap ratio, not an additive share"
+  }
+}

@@ -129,3 +129,22 @@ def test_no_aws_account_ids_in_committed_artifacts():
     pat = re.compile(r"(s3://[^\"]*[0-9]{12}|arn:aws:[^\"]*:[0-9]{12}:)")
     for p in list((ROOT / "genai" / "runs").glob("*.json")) + list((ROOT / "results").glob("*.json")):
         assert not pat.search(p.read_text()), p
+
+
+# --- U.S. card market trends (Federal Reserve Payments Study)
+
+def test_frps_transcription_consistent():
+    import payments_market_trends as M
+    v = M.validate(M.load())
+    assert v["pass"] and v["checks"] > 300
+
+
+def test_frps_matches_fed_key_findings():
+    # figures the Fed states in its CY2015-24 key findings: remote 38.4% of GP card payments by number and
+    # 55.9% by value in 2024; contactless 46.6% of in-person chip payments; chip 93.4% of in-person (rounding)
+    import payments_market_trends as M
+    t = M.trends(M.load())
+    assert t["remote_share_of_gp"]["2024"] == {"number_pct": 38.4, "value_pct": 55.9}
+    assert t["contactless_share_of_chip_pct"]["GP_TOTAL"]["2024"] == 46.6
+    assert abs(t["in_person_chip_share_pct"]["2024"] - 93.4) <= 0.15
+    assert t["card_mix"]["CREDIT"]["cagr_2021_24_number"] > t["card_mix"]["DEBIT_NONPREPAID"]["cagr_2021_24_number"]
