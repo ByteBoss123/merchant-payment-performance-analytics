@@ -8,6 +8,7 @@ Also runs data-quality checks and writes results/dq_checks.json.
 """
 import json
 import pathlib
+import re
 import sys
 
 import duckdb
@@ -15,6 +16,7 @@ import duckdb
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 DB = ROOT / "data" / "payments.duckdb"
+IDENT = re.compile(r"[a-z_][a-z0-9_]*")
 
 
 def build(db_path=DB):
@@ -22,12 +24,18 @@ def build(db_path=DB):
         db_path.unlink()
     con = duckdb.connect(str(db_path))
     tables = ["orders", "order_payments", "order_items", "sellers", "order_reviews", "products", "customers"]
+    # File paths are bound as query parameters, and table names come from a fixed allow-list checked
+    # against a strict identifier pattern, so no path or name text is spliced into SQL (Bandit B608).
     for t in tables:
-        con.execute(f"create table raw_{t} as select * from read_csv_auto('{RAW}/olist_{t}_dataset.csv', header=true)")
-    con.execute(f"create table raw_category_translation as select * from read_csv_auto('{RAW}/product_category_name_translation.csv', header=true)")
+        if not IDENT.fullmatch(t):
+            raise ValueError(f"unsafe table name: {t!r}")
+        con.execute(f"create table raw_{t} as select * from read_csv_auto(?, header=true)",  # nosec B608 (t is allow-listed + IDENT-checked)
+                    [str(RAW / f"olist_{t}_dataset.csv")])
+    con.execute("create table raw_category_translation as select * from read_csv_auto(?, header=true)",
+                [str(RAW / "product_category_name_translation.csv")])
     con.execute((ROOT / "sql" / "models.sql").read_text())
     fed = ROOT / "data" / "fed" / "regii_avg_interchange_2024.csv"
-    con.execute(f"create table ref_debit_interchange_2024 as select * from read_csv_auto('{fed}')")
+    con.execute("create table ref_debit_interchange_2024 as select * from read_csv_auto(?)", [str(fed)])
     dq = run_dq(con)
     (ROOT / "results").mkdir(exist_ok=True)
     (ROOT / "results" / "dq_checks.json").write_text(json.dumps(dq, indent=2, default=str))

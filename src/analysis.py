@@ -97,7 +97,8 @@ def approval_impact(df):
     f = ("is_late ~ approval_days + log_price + freight_ratio + n_items + promised_days"
          " + C(customer_state) + C(month) + C(cat30)")
     m = smf.logit(f, data=df).fit(disp=0, maxiter=100, method="newton")
-    assert m.mle_retvals["converged"], "logit did not converge"
+    if not m.mle_retvals["converged"]:  # explicit check: asserts are stripped under python -O (Bandit B101)
+        raise RuntimeError("logit did not converge")
     b, se = m.params["approval_days"], m.bse["approval_days"]
     # average marginal effect of one extra approval day on late probability: mean(p(1-p)) * beta
     p = m.predict(df)

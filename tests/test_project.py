@@ -102,3 +102,30 @@ def test_repair_only_prepends_select_to_expressions():
 def test_repair_cannot_unblock_writes():
     with pytest.raises(A.GuardrailError):
         A.check_sql(A.repair_sql("DROP TABLE dim_seller"))
+
+
+# --- security regressions (findings from the Bandit / secrets scan, see SECURITY.md)
+
+def test_trailing_comment_query_runs():
+    # Before the fix the row cap was pasted around raw text, so "-- comment" swallowed ") as q limit ..."
+    # and a query that passed the guardrail crashed at execution.
+    assert A.run_sql("select count(*) from fact_order -- total orders") == [(99441,)]
+
+
+def test_row_cap_enforced_over_inner_limit():
+    assert len(A.run_sql("select order_id from fact_order limit 5000000")) == A.MAX_ROWS
+
+
+def test_table_name_pattern_rejects_injection():
+    import build_warehouse as W
+    assert W.IDENT.fullmatch("order_payments")
+    for bad in ["orders; drop table x", "x' --", "Orders", "1orders", "a b"]:
+        assert not W.IDENT.fullmatch(bad)
+
+
+def test_no_aws_account_ids_in_committed_artifacts():
+    import re
+    # AWS account IDs appear in bucket names and ARNs; neither should ship in a public repo
+    pat = re.compile(r"(s3://[^\"]*[0-9]{12}|arn:aws:[^\"]*:[0-9]{12}:)")
+    for p in list((ROOT / "genai" / "runs").glob("*.json")) + list((ROOT / "results").glob("*.json")):
+        assert not pat.search(p.read_text()), p

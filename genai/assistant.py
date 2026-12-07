@@ -123,8 +123,12 @@ def run_sql(sql, con=None):
     check_sql(sql)
     own = con is None
     con = con or connect_readonly()
+    # Build the row-capped query from the validated AST instead of pasting raw text into an f-string
+    # (Bandit B608). Text concatenation let a valid query with a trailing "-- comment" swallow the wrapper,
+    # so the executed SQL differed from the SQL the guardrail checked.
+    capped = exp.select("*").from_(sqlglot.parse_one(sql, read="duckdb").subquery("q")).limit(MAX_ROWS)
     try:
-        rows = con.execute(f"select * from ({sql}) as q limit {MAX_ROWS}").fetchall()
+        rows = con.execute(capped.sql(dialect="duckdb")).fetchall()
     finally:
         if own:
             con.close()

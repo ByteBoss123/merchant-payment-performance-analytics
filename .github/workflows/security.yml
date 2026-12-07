@@ -1,0 +1,35 @@
+name: security
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 1"   # weekly re-scan: new CVEs land against unchanged pins
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install scanners
+        run: pip install bandit==1.9.* pip-audit==2.* detect-secrets==1.5.*
+      - name: Bandit (static analysis, fails on any finding)
+        run: bandit -r src genai -f txt
+      - name: pip-audit (known CVEs in pinned dependencies)
+        run: pip-audit -r requirements.lock --strict --desc
+      - name: detect-secrets (fails on secrets not in the reviewed baseline)
+        run: git ls-files -z | xargs -0 detect-secrets-hook --baseline .secrets.baseline
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.lock
+      - run: bash scripts/fetch_data.sh
+      - run: bash run_all.sh

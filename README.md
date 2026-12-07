@@ -22,7 +22,7 @@ python src/analysis.py             # KPIs, approval-delay impact model, late-ris
 python src/seller_scorecard.py     # merchant scorecard vs category peers + recommendations
 python src/debit_cost_benchmark.py # Fed Reg II routing/cost benchmark (table validated first)
 python genai/golden_set.py && python genai/evaluate.py oracle
-python -m pytest -q tests          # 19 tests
+python -m pytest -q tests          # 23 tests (19 + 4 security regressions)
 ```
 `sql/models.sql` (DuckDB, executed) and `sql/snowflake_ddl.sql` (Snowflake port with a read-only role; syntax-parsed, **not executed** against Snowflake).
 
@@ -67,6 +67,11 @@ $0.26/txn vs $0.61 on dual-message ($0.35, 57.4% lower; 0.74 per $100). For cove
 slightly (-$0.02). Adding merchant-borne fraud (2023): dual-message all-in 0.905% of value vs at most 0.607% for
 single-message (upper bound, because the Fed does not publish the merchant share for single-message). Network
 and acquirer fees are excluded.
+
+## Security scanning
+Bandit, pip-audit (on pinned `requirements.lock`), detect-secrets and CodeQL run in CI, with weekly re-scans and Dependabot.
+The first scan found and fixed a real guardrail bug: the SQL that ran was not the SQL that had been checked. It also
+found an AWS account ID in committed eval logs (redacted, with a test that blocks it from coming back). See [SECURITY.md](SECURITY.md).
 
 ## GenAI text-to-SQL assistant (`genai/`)
 - Guardrails, two layers: (1) sqlglot AST check: one statement, SELECT only, allow-listed tables, no file/table
