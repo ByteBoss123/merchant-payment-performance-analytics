@@ -148,3 +148,56 @@ def test_frps_matches_fed_key_findings():
     assert t["contactless_share_of_chip_pct"]["GP_TOTAL"]["2024"] == 46.6
     assert abs(t["in_person_chip_share_pct"]["2024"] - 93.4) <= 0.15
     assert t["card_mix"]["CREDIT"]["cagr_2021_24_number"] > t["card_mix"]["DEBIT_NONPREPAID"]["cagr_2021_24_number"]
+
+
+# --- data retention job
+
+def _retention_run(tmp_path, **kw):
+    import retention as R
+    return R, R.run(db_path=tmp_path / "w.duckdb", archive_dir=tmp_path / "archive",
+                    report_path=tmp_path / "report.json", **kw)
+
+
+def test_retention_archives_reconciles_and_is_idempotent(tmp_path):
+    import duckdb
+    R, rec = _retention_run(tmp_path)
+    assert rec["reconciled"] and rec["archived_this_run"]["orders"] == rec["orders_to_archive"] > 0
+    con = duckdb.connect(str(tmp_path / "w.duckdb"), read_only=True)
+    assert con.execute("select count(*) from fact_order where purchased_at < ?", [rec["hot_cutoff"]]).fetchone()[0] == 0
+    assert con.execute("select count(*) from raw_customers where customer_unique_id is null "
+                       "and (customer_zip_code_prefix is not null or customer_city is not null)").fetchone()[0] == 0
+    con.close()
+    again = R.run(db_path=tmp_path / "w.duckdb", archive_dir=tmp_path / "archive",
+                  report_path=tmp_path / "report.json", fresh_copy=False)
+    assert again["archived_this_run"] == {"orders": 0, "payments": 0, "payment_value": 0.0}
+    assert len(json.loads((tmp_path / "report.json").read_text())) == 2
+
+
+def test_retention_rolls_back_on_reconciliation_failure(tmp_path, monkeypatch):
+    import duckdb
+    import retention as R
+    real = R.archive_totals
+    calls = {"n": 0}
+
+    def broken(d):  # second call (after the move) under-reports one archived payment
+        calls["n"] += 1
+        r = real(d)
+        if calls["n"] == 2:
+            r["payments"] -= 1
+        return r
+    monkeypatch.setattr(R, "archive_totals", broken)
+    with pytest.raises(R.ReconciliationError):
+        R.run(db_path=tmp_path / "w.duckdb", archive_dir=tmp_path / "archive", report_path=tmp_path / "report.json")
+    con = duckdb.connect(str(tmp_path / "w.duckdb"), read_only=True)
+    assert con.execute("select count(*) from fact_order").fetchone()[0] == 99441  # nothing deleted
+    con.close()
+    assert not list((tmp_path / "archive").rglob("*.parquet"))   # partial archive cleaned up
+    assert not (tmp_path / "report.json").exists()
+
+
+def test_retention_dry_run_writes_nothing(tmp_path):
+    import retention as R
+    rec = R.run(db_path=tmp_path / "w.duckdb", archive_dir=tmp_path / "archive",
+                report_path=tmp_path / "report.json", dry_run=True)
+    assert rec["orders_to_archive"] > 0
+    assert not (tmp_path / "w.duckdb").exists() and not (tmp_path / "archive").exists()

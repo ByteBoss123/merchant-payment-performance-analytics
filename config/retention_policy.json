@@ -1,0 +1,17 @@
+{
+  "as_of": "max_event_time",
+  "_as_of_note": "Olist is a historical 2016-2018 extract, so 'now' is the latest purchase timestamp in the data, not the wall clock.",
+  "hot_storage": {
+    "fact_order":   {"time_column": "purchased_at", "keep_months": 12, "action": "archive_then_delete"},
+    "fact_payment": {"key": "order_id", "follows": "fact_order", "action": "archive_then_delete"}
+  },
+  "personal_data": {
+    "raw_customers": {
+      "inactive_months": 24,
+      "action": "anonymize",
+      "null_columns": ["customer_unique_id", "customer_zip_code_prefix", "customer_city"],
+      "keep_columns": ["customer_id", "customer_state"]
+    }
+  },
+  "archive_format": "parquet, partitioned by purchase year"
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "run_at_utc": "2026-12-08T00:14:31+00:00",
+    "dry_run": false,
+    "as_of": "2018-10-17 17:30:18",
+    "hot_cutoff": "2017-10-17 17:30:18",
+    "personal_data_cutoff": "2016-10-17 17:30:18",
+    "orders_to_archive": 30096,
+    "customers_to_anonymize": 318,
+    "hot_before": {
+      "orders": 99441,
+      "payments": 103886,
+      "payment_value": 16008872.12
+    },
+    "hot_after": {
+      "orders": 69345,
+      "payments": 71989,
+      "payment_value": 11122555.42
+    },
+    "archived_this_run": {
+      "orders": 30096,
+      "payments": 31897,
+      "payment_value": 4886316.7
+    },
+    "customers_anonymized_total": 318,
+    "reconciled": true
+  },
+  {
+    "run_at_utc": "2026-12-08T00:14:31+00:00",
+    "dry_run": false,
+    "as_of": "2018-10-17 17:30:18",
+    "hot_cutoff": "2017-10-17 17:30:18",
+    "personal_data_cutoff": "2016-10-17 17:30:18",
+    "orders_to_archive": 0,
+    "customers_to_anonymize": 0,
+    "hot_before": {
+      "orders": 69345,
+      "payments": 71989,
+      "payment_value": 11122555.42
+    },
+    "hot_after": {
+      "orders": 69345,
+      "payments": 71989,
+      "payment_value": 11122555.42
+    },
+    "archived_this_run": {
+      "orders": 0,
+      "payments": 0,
+      "payment_value": 0.0
+    },
+    "customers_anonymized_total": 318,
+    "reconciled": true
+  }
+]

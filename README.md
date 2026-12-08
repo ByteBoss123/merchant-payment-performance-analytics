@@ -23,8 +23,9 @@ python src/analysis.py             # KPIs, approval-delay impact model, late-ris
 python src/seller_scorecard.py     # merchant scorecard vs category peers + recommendations
 python src/debit_cost_benchmark.py # Fed Reg II routing/cost benchmark (table validated first)
 python src/payments_market_trends.py # U.S. card market trends 2015-2024 (Fed Payments Study, validated first)
+python src/retention.py            # data retention: archive + delete expired rows, anonymize inactive customers
 python genai/golden_set.py && python genai/evaluate.py oracle
-python -m pytest -q tests          # 25 tests
+python -m pytest -q tests          # 28 tests
 ```
 `sql/models.sql` (DuckDB, executed) and `sql/snowflake_ddl.sql` (Snowflake port with a read-only role; syntax-parsed, **not executed** against Snowflake).
 
@@ -90,6 +91,20 @@ The figures reproduce the Fed's own key findings (remote 38.4% / 55.9%, contactl
 93.4%, within rounding). Tableau-ready long table: `results/market_trends_long.csv`. Limits: these are national
 aggregates and do not cover Brazil (the Olist data). The merchant implications are directional reasoning; they are
 not modeled cost estimates.
+
+## Data retention (`src/retention.py`, `config/retention_policy.json`)
+- **Hot storage:** orders older than 12 months, and their payments, are archived to Parquet partitioned by purchase year, then deleted from the hot tables.
+- **Personal data:** customers with no order in 24 months get their unique ID, zip prefix and city set to null. State is kept for aggregate reporting.
+- **"Now":** this is a historical 2016-2018 extract, so "now" is the latest purchase in the data.
+- **Safety:** the job runs in one transaction on a copy of the warehouse, so the analysis above keeps full history.
+  - It refuses to commit unless hot + archived row counts and payment totals match the pre-run snapshot exactly.
+  - On failure it rolls back and deletes that run's Parquet files.
+  - `--dry-run` reports changes without writing anything.
+  - A second run changes nothing.
+- **Latest run:** 30,096 orders and 31,897 payments archived (BRL 4,886,316.70, reconciled to the cent), and 318 customer records anonymized.
+- **Audit log:** `results/retention_report.json`. Tests cover reconciliation, idempotency, dry run, and rollback after a forced reconciliation failure.
+
+CI runs the full pipeline and test suite in a shared GitHub Actions `test` environment on every push and pull request.
 
 ## Security scanning
 Bandit, pip-audit (on pinned `requirements.lock`), detect-secrets and CodeQL run in CI, with weekly re-scans and Dependabot.

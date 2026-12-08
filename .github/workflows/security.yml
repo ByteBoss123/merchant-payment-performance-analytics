@@ -25,6 +25,7 @@ jobs:
         run: git ls-files -z | xargs -0 detect-secrets-hook --baseline .secrets.baseline
   test:
     runs-on: ubuntu-latest
+    environment: test   # shared GitHub test environment: every push and PR runs the full pipeline + suite here
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
